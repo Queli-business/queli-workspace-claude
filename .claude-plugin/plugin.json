@@ -1,0 +1,25 @@
+{
+  "name": "queli-workspace",
+  "displayName": "Queli Workspace",
+  "version": "1.7.0",
+  "description": "Bring your company brain, CRM and ERP into Claude with Queli Workspace.",
+  "author": {
+    "name": "Queli d.o.o.",
+    "email": "hello@queli.ai",
+    "url": "https://www.queli.ai"
+  },
+  "homepage": "https://www.queli.ai",
+  "keywords": [
+    "queli",
+    "company-brain",
+    "crm",
+    "erp",
+    "knowledge",
+    "operations",
+    "workspace"
+  ],
+  "icon": "./assets/queli-icon.png",
+  "supportUrl": "https://www.queli.ai/contact",
+  "privacyPolicyUrl": "https://www.queli.ai/privacy",
+  "termsOfServiceUrl": "https://www.queli.ai/terms-of-service"
+}

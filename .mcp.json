@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "queli-workspace": {
+      "type": "http",
+      "url": "https://connect.queli-makra.com/api/mcp"
+    }
+  }
+}
